@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>MemorableSong — Custom Songs for the People You Love</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top-banner">
+    <span>Create your custom song today with <strong>memorablesong.com</strong></span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Turn their story into a song they’ll never forget.</h1>
+      <p>Answer 6 quick prompts. Preview custom lyrics in seconds. Unlock the full studio track via Paystack.</p>
+    </section>
+
+    <!-- STEP 1: INTAKE FORM -->
+    <section id="step-intake" class="card">
+      <h2>1. Tell us about the recipient</h2>
+      <form id="intake-form">
+        <label>
+          Recipient’s Name
+          <input type="text" id="recipient" placeholder="e.g. Tunde" required />
+        </label>
+
+        <label>
+          Your Relationship
+          <input type="text" id="relationship" placeholder="e.g. Wife, Best Friend, Mum" required />
+        </label>
+
+        <label>
+          Occasion
+          <select id="occasion" required>
+            <option value="Birthday">Birthday</option>
+            <option value="Anniversary">Anniversary</option>
+            <option value="Wedding">Wedding</option>
+            <option value="Appreciation / Just Because">Appreciation / Just Because</option>
+            <option value="Apology">Apology</option>
+            <option value="Graduation">Graduation</option>
+          </select>
+        </label>
+
+        <label>
+          Music Vibe / Genre
+          <select id="genre" required>
+            <option value="Afrobeats (Warm & Uplifting)">Afrobeats (Warm & Uplifting)</option>
+            <option value="Acoustic Soul / Ballad">Acoustic Soul / Ballad</option>
+            <option value="R&B Slow Jam">R&B Slow Jam</option>
+            <option value="Gospel-Inspired">Gospel-Inspired</option>
+            <option value="Pop Anthem">Pop Anthem</option>
+          </select>
+        </label>
+
+        <label>
+          Key Memories / Inside Jokes
+          <textarea id="memories" rows="3" placeholder="How you met, a funny trip, what makes them special..." required></textarea>
+        </label>
+
+        <label>
+          Your Email (for delivery)
+          <input type="email" id="email" placeholder="you@example.com" required />
+        </label>
+
+        <button type="submit" id="btn-generate" class="btn-primary">
+          Write Custom Lyrics →
+        </button>
+      </form>
+    </section>
+
+    <!-- STEP 2: LYRICS PREVIEW & EDIT -->
+    <section id="step-lyrics" class="card hidden">
+      <h2>2. Review & tweak your lyrics</h2>
+      <p class="muted">You can edit any line before we generate the track.</p>
+      <textarea id="lyrics-box" rows="12"></textarea>
+
+      <div class="actions">
+        <button id="btn-back" class="btn-secondary">← Edit Details</button>
+        <button id="btn-checkout" class="btn-primary">Unlock Full Song — ₦15,000</button>
+      </div>
+    </section>
+
+    <!-- STEP 3: SUCCESS / GIFT REVEAL -->
+    <section id="step-done" class="card hidden">
+      <h2>Payment Confirmed</h2>
+      <p>Your custom song for <strong id="done-name"></strong> is rendering now.</p>
+      <p class="muted">We’ve sent your private Gift Reveal link and receipt to <strong id="done-email"></strong>.</p>
+      <div class="ugc-box">
+        <strong>Want a free lyric-video card?</strong>
+        <p>Record their reaction when they hear it and tag <strong>@memorablesong</strong> on Instagram or TikTok.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
